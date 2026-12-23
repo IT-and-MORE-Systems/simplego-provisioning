@@ -94,7 +94,6 @@ SimpleGo Provisioning is one part of the SimpleGo security suite:
 | SimpleGo Desktop | https://github.com/IT-and-MORE-Systems/simplego-messenger/tree/main/apps/multiplatform/desktop | The same messenger on the laptop; runs inside SimpleGo OS |
 | SimpleGo OS | https://github.com/IT-and-MORE-Systems/simplego-os | The hardened laptop system; off means encrypted |
 | SimpleGo Phone | https://github.com/IT-and-MORE-Systems/simplego-phone | Our own phone with an ESP32-P4 and a touchscreen; in development |
-| SimpleGo hardware client | https://github.com/IT-and-MORE-Systems/SimpleGo | The ESP32 client: dedicated secure communication devices |
 | SimpleGo Provisioning | https://github.com/IT-and-MORE-Systems/simplego-provisioning | The admin tool: checks, prepares, activates and delivers every device of a customer, sets its options, prepares its groups and directory |
 | SimpleGo Distribution | https://github.com/IT-and-MORE-Systems/simplego-distribution | Install images and packages, built from source |
 
